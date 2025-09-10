@@ -1,0 +1,79 @@
+@keyframes you {
+  from {background: #000;}
+  to{background-color: rgb(29, 51, 8);}
+
+}
+body{
+    margin: 10px;
+    padding: 10px;
+    background: #000;
+    color: rgb(0, 0, 0);
+    animation: you 8s 1s infinite;
+}
+.firstnav{
+    background-color: rgb(255, 255, 255);
+    margin-top: -18px;
+    margin-left: -18px;
+    margin-right: -18px;
+    height: 100px;
+    display: flex;
+}
+.img1{
+    padding-left: 30px;
+}
+@keyframes example {
+  from {color: purple;}
+  to {color:rgb(245, 100, 124);}
+}
+.firsth1{
+    margin-top: 30px;
+    font-style: italic;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 45px;
+    font-weight: 600;
+    padding-left: 350px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    animation: example 3s 0s infinite ;
+    
+}
+.section1{
+  background-color: beige;
+    height: 450px;
+    padding-left: 20px;
+    opacity: 0.5;
+    border-radius: 40px;
+  }
+.seconddiv{
+  color: rgb(255, 255, 255);
+}
+.thirddiv{
+ display: flex;
+ flex-direction: row;
+  margin: 15px;
+  padding-top: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-left: 55px;
+
+}
+input{
+  border-radius: 10px;
+  border-color: purple  ;
+  margin-top: 1ch;
+  height: 24px;
+  width: 200px; 
+  margin-right: 100px;
+  margin-bottom: 80px;
+  color: rgb(0, 0, 0);
+}
+label{
+  color: rgb(0, 0, 0);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 18px;
+  padding-top: 11px;
+}
+
+
